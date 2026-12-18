@@ -116,6 +116,11 @@ const TEMPLATES = [
     price:'Rp 20.000', badge:'Premium', thumb:'img/thumb10.png',
     demo:'https://web10-egift.vercel.app/' },
 
+   { name:'Web #11', icon:'fa-crown', emoji:'🎉',
+    desc:'Kado ulang tahun digital: amplop yang dibuka, surat personal dengan fotomu, dan botol catatan yang bisa dikocok. Lengkap dengan musik pilihanmu. Pesan sekarang, jadi dalam sekejap!',
+    price:'Rp 13.000', badge:'Baru', thumb:'img/thumb11.png',
+    demo:'https://web11-egift.vercel.app/' },
+
   // ➕ Tambah template baru di atas baris ini
 ];
 
